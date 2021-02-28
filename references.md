@@ -6,3 +6,5 @@ https://github.com/vvendigo/Darklands
 https://github.com/vvendigo/Darklands
 
 https://bitbucket.org/olemars/dldecoder/src/master/
+
+https://github.com/illusium77/darklandscompanion
